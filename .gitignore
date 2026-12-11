@@ -66,3 +66,12 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Visual Studio
+.vs/
+obj/
+*.vcxproj.user
+
+# The exercise requires these two standalone executables.
+!bin/x64/Release/ProgressBarExercise.exe
+!bin/Win32/Release/ProgressBarExercise.exe
